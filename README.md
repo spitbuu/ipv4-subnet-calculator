@@ -16,3 +16,24 @@ The output is JSON containing the network address, prefix, netmask, wildcard, br
 ## Scope
 
 IPv4 only. No external services, accounts, branding or bundled third-party code. Distributed under the MIT License. See LICENSE.
+
+## Examples
+
+```bash
+python3 subnet.py 10.0.0.1/31
+python3 subnet.py 10.0.0.9/32
+```
+
+Invalid input exits with status 2 and prints an error to stderr. The CLI
+accepts IPv4 addresses and CIDR networks supported by Python's
+`ipaddress.IPv4Network`.
+
+## Development
+
+Run the complete test suite without installing dependencies.
+
+```bash
+python3 -m unittest discover -v
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
