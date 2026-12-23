@@ -37,3 +37,18 @@ python3 -m unittest discover -v
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
+
+## Practical example
+
+To plan a /27 subnet around `172.16.0.37`, run:
+
+```bash
+python3 subnet.py 172.16.0.37/27
+```
+
+The network is `172.16.0.32/27`, with usable hosts
+`172.16.0.33` through `172.16.0.62` and 30 usable addresses.
+The last address is `172.16.0.63`. JSON output can be consumed by scripts.
+
+The calculator describes one IPv4 block at a time. It does not scan networks,
+allocate addresses or validate whether a subnet is available in your network.
